@@ -2,7 +2,11 @@ Little Nmap Tool (Nivel: SMR1) 🛠️
 
 
 
-[![Web Oficial - Little Suite](https://img.shields.io/badge/WEB_OFICIAL-LITTLE_SUITE-7C3AED?style=for-the-badge&logo=cloudflare&logoColor=white)](https://square-union-8bc2.littleldemon420.workers.dev/)
+<p align="center">
+  <a href="https://square-union-8bc2.littleldemon420.workers.dev/" target="_blank">
+    <img src="https://raw.githubusercontent.com/LittleDemon420/LittleDemon420/main/assets/little-suite-btn.svg" alt="Visitar Little Suite - Web Oficial" width="460" />
+  </a>
+</p>
 
 
 es un script interactivo diseñado para simplificar y agilizar el uso de Nmap. Ideal para auditores de red y entusiastas de la ciberseguridad que buscan ejecutar escaneos comunes de forma rápida a través de una interfaz de terminal intuitiva y organizada.
